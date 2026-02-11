@@ -477,6 +477,8 @@ model User {
 
   // Used to lock the user account
   locked                         Boolean                       @default(false)
+  abuseScore                     Int                           @default(0)
+  abuseData                      Json?
   platformOAuthClients           PlatformOAuthClient[]
   AccessToken                    AccessToken[]
   RefreshToken                   RefreshToken[]
@@ -2452,6 +2454,10 @@ enum WatchlistType {
   EMAIL
   DOMAIN
   USERNAME
+  SPAM_KEYWORD
+  SUSPICIOUS_DOMAIN
+  EMAIL_PATTERN
+  REDIRECT_DOMAIN
 }
 
 enum WatchlistAction {

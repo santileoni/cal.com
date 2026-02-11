@@ -37,6 +37,7 @@ export type AppFlags = {
   "monthly-proration": boolean;
   "hwm-seating": boolean;
   "sidebar-tips": boolean;
+  "abuse-scoring": boolean;
 };
 
 export type TeamFeatures = Record<keyof AppFlags, boolean>;

@@ -36,6 +36,7 @@ const initialData: AppFlags = {
   "monthly-proration": false,
   "hwm-seating": false,
   "sidebar-tips": false,
+  "abuse-scoring": false,
 };
 
 if (process.env.NEXT_PUBLIC_IS_E2E) {
